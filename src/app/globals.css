@@ -207,6 +207,7 @@
   visibility: hidden;
 }
 .hero-slide.active .hero-text {
+  visibility: visible;
   animation: slideExpandUp 1.6s ease-out forwards;
 }
 .hero-slide.active .hero-text:nth-child(1) {
@@ -221,32 +222,41 @@
 @keyframes slideExpandUp {
   0% {
     opacity: 0;
+    visibility: visible;
     transform: translateY(100%) scaleX(0.5);
   }
   30% {
     opacity: 1;
+    visibility: visible;
     transform: translateY(-8%) scaleX(0.5);
   }
   40% {
+    visibility: visible;
     transform: translateY(2%) scaleX(0.5);
   }
   50% {
+    visibility: visible;
     transform: translateY(0%) scaleX(1.1);
   }
   60% {
+    visibility: visible;
     transform: translateY(0%) scaleX(0.9);
   }
   70% {
+    visibility: visible;
     transform: translateY(0%) scaleX(1.05);
   }
   80% {
+    visibility: visible;
     transform: translateY(0%) scaleX(0.95);
   }
   90% {
+    visibility: visible;
     transform: translateY(0%) scaleX(1.02);
   }
   100% {
     opacity: 1;
+    visibility: visible;
     transform: translateY(0%) scaleX(1);
   }
 }
