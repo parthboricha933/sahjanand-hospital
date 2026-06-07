@@ -1423,8 +1423,32 @@ function CallToActionBanner() {
 // ─── Main Page ──────────────────────────────────────────────────────────────
 
 export default function Home() {
+  const [pageLoaded, setPageLoaded] = useState(false)
+
+  useEffect(() => {
+    // Trigger stripe loading bar completion after page renders
+    const timer = setTimeout(() => {
+      const stripe = document.querySelector('.stripe-loading-indicator') as HTMLElement | null
+      if (stripe) {
+        stripe.classList.add('loaded')
+      }
+      // Remove stripe bar from DOM after fade out
+      setTimeout(() => {
+        setPageLoaded(true)
+      }, 800)
+    }, 1200)
+    return () => clearTimeout(timer)
+  }, [])
+
   return (
     <div className="min-h-screen flex flex-col" style={{ fontFamily: 'var(--font-lato)' }}>
+      {/* Stripe Loading Bar */}
+      {!pageLoaded && (
+        <div className="stripe-loading-indicator">
+          <div className="stripe" />
+          <div className="stripe-loaded" />
+        </div>
+      )}
       <Header />
       <main>
         <HeroSlider />
