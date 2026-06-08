@@ -18,27 +18,32 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-  title: "Sahjanand Ayurvedic Hospital | Authentic Ayurvedic Healing in Rajula, Gujarat",
+  title: "Sahjanand Multi-Speciality Hospital | Gynecology, Orthopedics & Ayurveda — Rajula, Gujarat",
   description:
-    "Experience traditional Ayurvedic healing at Sahjanand Ayurvedic Hospital in Rajula, Gujarat. Specialized Panchakarma treatments, pain management, stress management, and rejuvenation therapy by expert Ayurvedic physicians.",
+    "Sahjanand Multi-Speciality Hospital in Rajula, Gujarat offers expert Gynecology & Obstetrics, Orthopedics & Bone Care, and authentic Ayurvedic treatments under one roof. 24/7 emergency, modern facilities, experienced doctors.",
   keywords: [
-    "Ayurvedic Hospital",
+    "Multi-Speciality Hospital",
+    "Gynecology",
+    "Obstetrics",
+    "Orthopedics",
+    "Ayurveda",
     "Rajula",
     "Gujarat",
-    "Panchakarma",
-    "Ayurvedic Treatment",
     "Sahjanand Hospital",
-    "Holistic Health",
-    "Traditional Medicine",
+    "Maternity Hospital",
+    "Bone & Joint Care",
+    "Panchakarma",
+    "Pregnancy Care",
+    "Joint Replacement",
   ],
-  authors: [{ name: "Sahjanand Ayurvedic Hospital" }],
+  authors: [{ name: "Sahjanand Multi-Speciality Hospital" }],
   icons: {
     icon: "/logo.svg",
   },
   openGraph: {
-    title: "Sahjanand Ayurvedic Hospital | Rajula, Gujarat",
+    title: "Sahjanand Multi-Speciality Hospital | Rajula, Gujarat",
     description:
-      "Authentic Ayurvedic Healing — Traditional Panchakarma Treatments, Pain Management & Rejuvenation Therapy",
+      "Expert Gynecology & Obstetrics, Orthopedics & Ayurveda — Comprehensive Healthcare Under One Roof",
     type: "website",
   },
 };

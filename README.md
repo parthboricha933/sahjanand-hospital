@@ -1,50 +1,76 @@
-# Sahjanand Ayurvedic Hospital - Official Website
+# Sahjanand Multi-Speciality Hospital — Official Website
 
-A modern, responsive website for **Sahjanand Ayurvedic Hospital, Rajula, Gujarat** — inspired by the design patterns of [Amala Ayurvedic Hospital](https://www.amalaayurveda.org/).
+A modern, responsive multi-department website for **Sahjanand Multi-Speciality Hospital, Rajula, Gujarat** — featuring three departments: **Gynecology & Obstetrics** (primary), **Orthopedics**, and **Ayurveda**.
 
 ## 🏥 About
 
-This is the official website for Sahjanand Ayurvedic Hospital located in Rajula, Gujarat, India. The website showcases the hospital's Ayurvedic treatments, expert physicians, world-class facilities, and patient testimonials.
+Sahjanand Multi-Speciality Hospital provides comprehensive healthcare under one roof. This website serves as the digital front door for all three departments, allowing patients to explore services, meet doctors, and book appointments seamlessly through a unified interface with department-specific themes.
+
+## 🏗 Architecture
+
+The website uses a **single-page department switching** architecture. A fixed department switcher bar at the top allows visitors to toggle between three full-featured department sites:
+
+| Department | Theme Color | Default | Sections |
+|-----------|-------------|---------|----------|
+| **Gynecology & Obstetrics** | Pink (#be185d / #ec4899) | ✅ Yes | Hero, Features, Stats, About, 10 Treatments, 3 Doctors, Testimonials, Contact |
+| **Orthopedics** | Blue (#1e40af / #38bdf8) | — | Hero, About with Stats, 6 Services, 2 Doctors, Testimonials, Contact |
+| **Ayurveda** | Green-Gold (#1a4a2e / #c9a84c) | — | Hero, Features, About, 4 Treatments, 3 Doctors, 6 Facilities, Gallery, Testimonials, Contact |
+
+### Component Structure
+
+```
+src/
+├── app/
+│   ├── page.tsx              # Main page — department switcher + routing
+│   ├── layout.tsx            # Root layout (fonts, metadata, globals)
+│   └── globals.css           # All custom CSS + animations
+├── components/
+│   ├── gynecology-site.tsx    # Full Gynecology department website
+│   ├── orthopedics-site.tsx   # Full Orthopedics department website
+│   └── ayurveda-site.tsx      # Original Ayurvedic hospital website (unchanged)
+├── hooks/
+│   └── use-scroll-animate.ts # IntersectionObserver hook for scroll animations
+└── lib/
+    └── utils.ts
+```
 
 ## ✨ Features
 
-- **Hero Slider** — Full-screen image carousel with bouncy slideExpandUp text animations
-- **Stripe Loading Bar** — Welcome loading animation matching original site
-- **Scroll Animations** — 35+ elements animate on scroll using IntersectionObserver
-- **Parallax Scrolling** — Treatments section with parallax background effect
-- **Sticky Header** — Transparent over hero, solid on scroll
-- **Testimonials Carousel** — Auto-scrolling patient reviews
-- **Contact Form** — Appointment booking form
-- **Fully Responsive** — Mobile-first design with hamburger menu
+### Global
+- **Department Switcher** — Fixed top bar with colored tab indicators per department
+- **Stripe Loading Bar** — Welcome loading animation (green-gold gradient)
+- **Smooth Transitions** — Fade + translateY between department switches
+- **Fully Responsive** — Mobile-first design with hamburger menus per department
 
-## 🎨 Design
+### Per Department
+- **Hero Slider** — Full-screen image carousel with bouncy slideExpandUp text animations (staggered delays)
+- **Scroll Animations** — Elements animate on scroll using IntersectionObserver
+- **Parallax Sections** — Treatment/service backgrounds with parallax scrolling
+- **Sticky Headers** — Transparent over hero → solid color on scroll
+- **Testimonial Carousels** — Auto-scrolling patient review carousels with dots navigation
+- **Contact/Appointment Forms** — Department-specific forms with service dropdowns
+- **Feature Boxes** — Hover-scaling cards with department-themed icons
+- **Doctor Profiles** — Cards with hover effects, qualifications, and appointment links
 
-- **Color Theme**: Dark Green (#1a4a2e) + Saffron Gold (#c9a84c) — traditional Ayurvedic palette
+## 🎨 Design System
+
+| Department | Primary | Accent | Dark BG | Light BG |
+|-----------|---------|--------|---------|----------|
+| Gynecology | `#be185d` | `#ec4899` | `#1a2744` | `#fdf2f8` |
+| Orthopedics | `#1e40af` | `#38bdf8` | `#1a2744` | `#eff6ff` |
+| Ayurveda | `#1a4a2e` | `#c9a84c` | `#1a4a2e` | `#f5f5f0` |
+
 - **Typography**: Playfair Display (headings) + Lato (body)
-- **Animations**: slideExpandUp, parallax, scaleAppear, fade-in-on-scroll
+- **Animations**: slideExpandUp (elastic bounce), parallax, scaleAppear, fade-in-on-scroll
+- **No external animation libraries** — pure CSS + IntersectionObserver
 
 ## 🛠 Tech Stack
 
 - **Framework**: Next.js 16 (App Router)
 - **Language**: TypeScript 5
-- **Styling**: Tailwind CSS 4
-- **UI Components**: shadcn/ui (Lucide icons)
+- **Styling**: Tailwind CSS 4 + Custom CSS
+- **UI Icons**: Lucide React
 - **Deployment**: Vercel
-
-## 📦 Sections
-
-| Section | Description |
-|---------|-------------|
-| Hero Slider | 4-slide image carousel with text animations |
-| Features | Our Doctors, Facilities, Location |
-| About Us | Hospital overview with stats |
-| Treatments | Pain Management, Panchakarma, Stress, Rejuvenation |
-| Doctors | Expert physician profiles |
-| Facilities | Hospital infrastructure showcase |
-| Gallery | Photo gallery with hover effects |
-| Testimonials | Patient review carousel |
-| Contact | Contact form + information |
-| Footer | Links, social media, newsletter |
 
 ## 🚀 Getting Started
 
@@ -63,4 +89,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 📄 License
 
-© Sahjanand Ayurvedic Hospital, Rajula. All rights reserved.
+© Sahjanand Multi-Speciality Hospital, Rajula. All rights reserved.
