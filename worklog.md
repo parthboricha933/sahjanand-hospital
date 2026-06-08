@@ -22,3 +22,50 @@ Stage Summary:
 - Green/gold Ayurvedic color theme
 - Fully responsive (mobile hamburger menu included)
 - Lint passes clean, dev server running without errors
+
+# Multi-Speciality Hospital Website Conversion
+
+## Date: $(date)
+
+## Summary
+Converted the existing single Ayurvedic hospital website into a multi-speciality hospital website with three departments: Gynecology, Orthopedics, and Ayurveda. All departments share the same route (`/`) with client-side state switching.
+
+## Files Created/Modified
+
+### Created:
+1. **`src/hooks/use-scroll-animate.ts`** — Shared IntersectionObserver hook extracted from original page.tsx
+2. **`src/components/ayurveda-site.tsx`** — Complete Ayurveda site extracted from page.tsx, unchanged functionality. Exports `AyurvedaSite` component with Header, HeroSlider, FeatureBoxes, AboutSection, TreatmentsSection, DoctorsSection, FacilitiesSection, GallerySection, TestimonialsSection, ContactSection, CallToActionBanner, Footer.
+3. **`src/components/gynecology-site.tsx`** — New Gynecology & Obstetrics department with:
+   - Rose/pink theme (#be185d primary, #ec4899 accent)
+   - Emergency contact bar
+   - 4-slide hero slider, feature boxes, stats section
+   - About section with facilities list and mission
+   - 10 treatment/service cards
+   - 3 doctor profiles with qualifications
+   - Testimonial carousel
+   - Contact section with appointment form
+4. **`src/components/orthopedics-site.tsx`** — New Orthopedics department with:
+   - Blue theme (#1e40af primary, #38bdf8 accent)
+   - 2-slide hero slider
+   - About section with stats
+   - 6 service cards
+   - 2 doctor profiles
+   - Testimonial carousel
+   - Contact section with appointment form
+
+### Modified:
+5. **`src/app/page.tsx`** — New main entry with:
+   - Department switcher (pill/tab bar at top)
+   - Client-side state: activeDepartment (default: 'gynecology')
+   - Smooth fade transitions between departments
+   - Stripe loading bar preserved
+6. **`src/app/globals.css`** — Added:
+   - Department switcher styles (.dept-switcher, .dept-tab)
+   - Department transition styles (.dept-content)
+   - Gynecology theme overrides (btn-cta-gyn, section-heading-gyn, hero-dot-gyn, etc.)
+   - Orthopedics theme overrides (btn-cta-ortho, section-heading-ortho, hero-dot-ortho, etc.)
+   - Decorative patterns for each department
+
+## Verification
+- `bun run lint` — ✅ No errors
+- Dev server log — ✅ Compiled successfully, no runtime errors (only 404 for missing gyn-hero3.png which is expected)
