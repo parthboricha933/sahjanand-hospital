@@ -6,6 +6,7 @@ import {
   Phone,
   Mail,
   Clock,
+  MessageCircle,
   ChevronDown,
   Menu,
   X,
@@ -177,9 +178,11 @@ function Header() {
             }}
             className="flex items-center gap-3 no-underline"
           >
-            <div className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: ACCENT }}>
-              <Bone className="w-5 h-5" style={{ color: '#ffffff' }} />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Sahjanand Hospital logo"
+              className="w-10 h-10 rounded-full object-cover flex-shrink-0"
+            />
             <div className="flex flex-col">
               <span className="text-lg font-bold leading-tight" style={{ fontFamily: 'var(--font-playfair)', color: '#ffffff' }}>
                 Sahjanand
@@ -660,8 +663,9 @@ function ContactSection() {
             <div className="space-y-6">
               {[
                 { icon: MapPin, title: 'Hospital Address', lines: ['Sahjanand Multi-Speciality Hospital', 'Main Road, Rajula', 'Amreli District, Gujarat 365560'] },
-                { icon: Phone, title: 'Phone', lines: ['+91 98765 43210', '+91 02792 234567'] },
-                { icon: Mail, title: 'Email', lines: ['ortho@sahjanandhospital.com', 'appointments@sahjanandhospital.com'] },
+                { icon: Phone, title: 'Phone', lines: ['097230 12935'] },
+                { icon: Mail, title: 'Email', lines: ['rajeshbaldaniya111@gmail.com'] },
+                { icon: MessageCircle, title: 'WhatsApp', lines: ['+91 81407 67134'] },
                 { icon: Clock, title: 'Working Hours', lines: ['Monday - Saturday: 9:00 AM - 8:00 PM', 'Sunday: 10:00 AM - 4:00 PM'] },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4">
@@ -753,12 +757,14 @@ function Footer() {
   return (
     <footer style={{ backgroundColor: DARK }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full flex items-center justify-center" style={{ backgroundColor: ACCENT }}>
-                <Bone className="w-5 h-5" style={{ color: '#ffffff' }} />
-              </div>
+              <img
+                src="/logo.png"
+                alt="Sahjanand Hospital logo"
+                className="w-10 h-10 rounded-full object-cover flex-shrink-0"
+              />
               <div className="flex flex-col">
                 <span className="text-lg font-bold leading-tight" style={{ fontFamily: 'var(--font-playfair)', color: '#ffffff' }}>Sahjanand</span>
                 <span className="text-xs tracking-widest uppercase leading-tight" style={{ color: ACCENT, letterSpacing: '2px' }}>Orthopedics</span>
@@ -780,6 +786,28 @@ function Footer() {
                 </li>
               ))}
             </ul>
+          </div>
+
+          <div>
+            <h4 className="text-lg font-semibold mb-4" style={{ fontFamily: 'var(--font-playfair)', color: '#ffffff' }}>Contact Info</h4>
+            <div className="space-y-3">
+              <div className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 mt-1 flex-shrink-0" style={{ color: ACCENT }} />
+                <p className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)' }}>Main Road, Rajula, Gujarat 365560</p>
+              </div>
+              <div className="flex items-center gap-3">
+                <Phone className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
+                <a href="tel:09723012935" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>097230 12935</a>
+              </div>
+              <div className="flex items-center gap-3">
+                <MessageCircle className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
+                <a href="https://wa.me/918140767134" target="_blank" rel="noopener noreferrer" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>+91 81407 67134</a>
+              </div>
+              <div className="flex items-center gap-3">
+                <Mail className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
+                <a href="mailto:rajeshbaldaniya111@gmail.com" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>rajeshbaldaniya111@gmail.com</a>
+              </div>
+            </div>
           </div>
 
           <div>

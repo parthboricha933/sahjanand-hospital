@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Sahjanand Multi-Speciality Hospital" }],
   icons: {
-    icon: "/logo.svg",
+    icon: "/logo.png",
   },
   openGraph: {
     title: "Sahjanand Multi-Speciality Hospital | Rajula, Gujarat",

@@ -8,6 +8,7 @@ import {
   Phone,
   Mail,
   Clock,
+  MessageCircle,
   ChevronDown,
   Menu,
   X,
@@ -194,12 +195,11 @@ function Header() {
             }}
             className="flex items-center gap-3 no-underline"
           >
-            <div
-              className="w-10 h-10 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: '#c9a84c' }}
-            >
-              <Leaf className="w-5 h-5" style={{ color: '#1a4a2e' }} />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Sahjanand Hospital logo"
+              className="w-10 h-10 rounded-full object-cover flex-shrink-0"
+            />
             <div className="flex flex-col">
               <span
                 className="text-lg font-bold leading-tight"
@@ -1059,12 +1059,17 @@ function ContactSection() {
                 {
                   icon: Phone,
                   title: 'Phone',
-                  lines: ['+91 98765 43210', '+91 02792 234567'],
+                  lines: ['097230 12935'],
                 },
                 {
                   icon: Mail,
                   title: 'Email',
-                  lines: ['info@sahjanandhospital.com', 'appointments@sahjanandhospital.com'],
+                  lines: ['rajeshbaldaniya111@gmail.com'],
+                },
+                {
+                  icon: MessageCircle,
+                  title: 'WhatsApp',
+                  lines: ['+91 81407 67134'],
                 },
                 {
                   icon: Clock,
@@ -1196,12 +1201,11 @@ function Footer() {
           {/* Column 1: Logo & About */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div
-                className="w-10 h-10 rounded-full flex items-center justify-center"
-                style={{ backgroundColor: '#c9a84c' }}
-              >
-                <Leaf className="w-5 h-5" style={{ color: '#1a4a2e' }} />
-              </div>
+              <img
+                src="/logo.png"
+                alt="Sahjanand Hospital logo"
+                className="w-10 h-10 rounded-full object-cover flex-shrink-0"
+              />
               <div className="flex flex-col">
                 <span
                   className="text-lg font-bold leading-tight"
@@ -1262,15 +1266,21 @@ function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 flex-shrink-0" style={{ color: '#c9a84c' }} />
-                <p className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)' }}>
-                  +91 98765 43210
-                </p>
+                <a href="tel:09723012935" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>
+                  097230 12935
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <MessageCircle className="w-4 h-4 flex-shrink-0" style={{ color: '#c9a84c' }} />
+                <a href="https://wa.me/918140767134" target="_blank" rel="noopener noreferrer" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>
+                  +91 81407 67134
+                </a>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 flex-shrink-0" style={{ color: '#c9a84c' }} />
-                <p className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)' }}>
-                  info@sahjanandhospital.com
-                </p>
+                <a href="mailto:rajeshbaldaniya111@gmail.com" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>
+                  rajeshbaldaniya111@gmail.com
+                </a>
               </div>
             </div>
           </div>

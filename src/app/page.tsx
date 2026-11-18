@@ -52,9 +52,11 @@ export default function Home() {
         <div className="dept-switcher-inner">
           {/* Hospital Logo in switcher */}
           <div className="flex items-center gap-2 mr-4 pr-4 border-r border-white/20 flex-shrink-0">
-            <div className="w-7 h-7 rounded-full flex items-center justify-center" style={{ backgroundColor: '#0ea5e9' }}>
-              <Hospital className="w-4 h-4" style={{ color: '#ffffff' }} />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Sahjanand Hospital logo"
+              className="w-8 h-8 rounded-full object-cover flex-shrink-0"
+            />
             <span className="text-white font-bold text-xs sm:text-sm hidden sm:block" style={{ fontFamily: 'var(--font-playfair)', whiteSpace: 'nowrap' }}>
               Sahjanand Hospital
             </span>

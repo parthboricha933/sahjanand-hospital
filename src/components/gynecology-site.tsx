@@ -8,6 +8,7 @@ import {
   Phone,
   Mail,
   Clock,
+  MessageCircle,
   ChevronDown,
   Menu,
   X,
@@ -245,7 +246,7 @@ function Header() {
     <>
       {/* Emergency Bar */}
       <div className="py-2 text-center text-xs sm:text-sm font-medium" style={{ backgroundColor: '#be185d', color: '#ffffff', fontFamily: 'var(--font-lato)' }}>
-        📞 24/7 Emergency: <strong>+91 98765 00000</strong> &nbsp;|&nbsp; 🏥 Sahjanand Multi-Speciality Hospital, Rajula
+        📞 24/7 Emergency: <strong>097230 12935</strong> &nbsp;|&nbsp; 🏥 Sahjanand Multi-Speciality Hospital, Rajula
       </div>
       <header
         className={`site-header ${scrolled ? 'scrolled' : ''}`}
@@ -260,12 +261,11 @@ function Header() {
             }}
             className="flex items-center gap-3 no-underline"
           >
-            <div
-              className="w-10 h-10 rounded-full flex items-center justify-center"
-              style={{ backgroundColor: ACCENT }}
-            >
-              <Heart className="w-5 h-5" style={{ color: '#ffffff' }} />
-            </div>
+            <img
+              src="/logo.png"
+              alt="Sahjanand Hospital logo"
+              className="w-10 h-10 rounded-full object-cover flex-shrink-0"
+            />
             <div className="flex flex-col">
               <span className="text-lg font-bold leading-tight" style={{ fontFamily: 'var(--font-playfair)', color: '#ffffff' }}>
                 Sahjanand
@@ -820,8 +820,9 @@ function ContactSection() {
             <div className="space-y-6">
               {[
                 { icon: MapPin, title: 'Hospital Address', lines: ['Sahjanand Multi-Speciality Hospital', 'Main Road, Rajula', 'Amreli District, Gujarat 365560'] },
-                { icon: Phone, title: 'Phone', lines: ['+91 98765 00000 (Emergency)', '+91 02792 234567'] },
-                { icon: Mail, title: 'Email', lines: ['gynecology@sahjanandhospital.com', 'appointments@sahjanandhospital.com'] },
+                { icon: Phone, title: 'Phone', lines: ['097230 12935 (Emergency)', '097230 12935'] },
+                { icon: Mail, title: 'Email', lines: ['rajeshbaldaniya111@gmail.com'] },
+                { icon: MessageCircle, title: 'WhatsApp', lines: ['+91 81407 67134'] },
                 { icon: Clock, title: 'Working Hours', lines: ['Monday - Saturday: 9:00 AM - 8:00 PM', 'Sunday: 10:00 AM - 4:00 PM', 'Emergency: 24/7'] },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-4">
@@ -837,10 +838,11 @@ function ContactSection() {
                 </div>
               ))}
               <a
-                href="#"
+                href="https://wa.me/918140767134?text=Hello%20Sahjanand%20Hospital%2C%20I%20would%20like%20to%20book%20a%20gynecology%20appointment."
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 mt-4 px-6 py-3 rounded-lg font-bold text-sm transition-all duration-300 hover:shadow-lg"
                 style={{ backgroundColor: '#25D366', color: '#ffffff', textDecoration: 'none', fontFamily: 'var(--font-lato)' }}
-                onClick={(e) => e.preventDefault()}
               >
                 💬 WhatsApp Us
               </a>
@@ -966,11 +968,15 @@ function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
-                <p className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)' }}>+91 98765 00000</p>
+                <a href="tel:09723012935" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>097230 12935</a>
+              </div>
+              <div className="flex items-center gap-3">
+                <MessageCircle className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
+                <a href="https://wa.me/918140767134" target="_blank" rel="noopener noreferrer" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>+91 81407 67134</a>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 flex-shrink-0" style={{ color: ACCENT }} />
-                <p className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)' }}>gynecology@sahjanandhospital.com</p>
+                <a href="mailto:rajeshbaldaniya111@gmail.com" className="text-sm" style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-lato)', textDecoration: 'none' }}>rajeshbaldaniya111@gmail.com</a>
               </div>
             </div>
           </div>
